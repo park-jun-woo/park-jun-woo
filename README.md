@@ -24,7 +24,6 @@ AI가 만든 코드를 **검증할 수 있도록** 도구를 만듭니다.
 | 프로젝트 | 하는 일 |
 |---------|-------------|
 | [**GEUL**](https://github.com/park-jun-woo/geulc) | AI를 위한 의미 언어입니다. 각 주장에 출처와 시각, 신뢰도를 기록해 기계가 검증할 수 있게 합니다. |
-| [**HANGA**](https://github.com/park-jun-woo/hanga) | h-Categoriser Amgoud Neuron Graph Architecture. 매개변수 72개로 정확도 96.1%를 달성했습니다. 진화 방식이 역전파보다 36.7%p 앞섰습니다. |
 | [**DABEL5**](https://github.com/park-jun-woo/dabel5) | 자기 복제형 다이슨 스웜을 위한 공개 공학 설계와 구현 로드맵입니다. |
 
 ## 원칙
