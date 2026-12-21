@@ -16,10 +16,10 @@ AI가 문서를 찾고, 판단의 근거를 설명하고, 맡은 일을 끝냈�
 
 태양 주위에 수많은 독립 구조물을 배치해 에너지를 모으는 다이슨 스웜을 연구합니다. 우주에서 자원을 채취하고 생산 설비를 복제해 규모를 키우는 과정을 공학적으로 설계하고 공개합니다.
 
-## [toulminhq](https://github.com/toulminhq)
+## [tangine](https://github.com/tangine)
 
-- [**TANGO**](https://github.com/toulminhq/tango) — 한국어와 영어로 마크다운에 업무 절차와 판단 근거를 작성하면, 논증 구조를 검사하고 실행 코드를 생성합니다.
-- [**Toulmin**](https://github.com/toulminhq/toulmin) — 주장을 지지하는 근거와 반박, 예외가 어떻게 연결되는지 그래프로 표현하고 평가하는 규칙 엔진입니다.
+- [**Tangdown**](https://github.com/tangine/tangdown) — 한국어와 영어로 마크다운에 업무 절차와 판단 근거를 작성하면, 논증 구조를 검사하고 실행 코드를 생성합니다.
+- [**Tangine**](https://github.com/tangine/tangine) — 주장을 지지하는 근거와 반박, 예외가 어떻게 연결되는지 그래프로 표현하고 평가하는 규칙 엔진입니다.
 
 ---
 
