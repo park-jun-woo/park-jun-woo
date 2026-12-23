@@ -5,7 +5,7 @@ AI가 문서를 찾고, 판단의 근거를 설명하고, 맡은 일을 끝냈�
 ## [park-jun-woo](https://github.com/park-jun-woo)
 
 - [**yongol · 용골**](https://github.com/park-jun-woo/yongol) — CLI와 API 명세, 업무 규칙, 데이터 모델이 서로 맞는지 검사하고 Go 코드를 생성합니다.
-- [**komdit**](https://github.com/park-jun-woo/komdit) — 여러 폴더에 흩어진 HWP·워드·엑셀·PDF를 검색할 수 있도록 마크다운 사본을 한곳에 모읍니다. 원본이 바뀌면 사본도 갱신합니다.
+- [**mdman**](https://github.com/park-jun-woo/mdman) — 여러 폴더에 흩어진 HWP·워드·엑셀·PDF를 검색할 수 있도록 마크다운 사본을 한곳에 모읍니다. 원본이 바뀌면 사본도 갱신합니다.
 - [**reins**](https://github.com/park-jun-woo/reins) — AI 에이전트에게 맡길 작업을 퀘스트로 나눕니다. 각 퀘스트는 정해 둔 검증을 통과해야 완료됩니다.
 
 ## [GEUL · geul.org](https://geul.org/)
